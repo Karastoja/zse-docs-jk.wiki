@@ -1,3 +1,3 @@
 Welcome to the zse-docs-jk wiki!
 
-[4tp] [Jakub] [Karasiński]
+4tp Jakub Karasiński
