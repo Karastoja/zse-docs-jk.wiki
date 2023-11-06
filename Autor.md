@@ -1,3 +1,3 @@
-Welcome to the zse-docs-jk wiki!
-
 4tp Jakub Karasiński
+
+* E-mail: jakub.karasiński@zsegw.pl
