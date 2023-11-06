@@ -1,4 +1,3 @@
-# phpDocumentator
 # Narzędzie phpDocumentator
 [Link do narzędzia](https://www.phpdoc.org/)
 
